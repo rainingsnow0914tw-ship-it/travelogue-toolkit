@@ -1,0 +1,7 @@
+{
+ "limit": 25000,
+ "banned": ["#", "\\*\\*", "^---", "\\bmy workplace\\b", "勤務先"],
+ "home_words": ["Sapporo", "札幌"],
+ "home_allowed_context": "(airport|flight|airlines|took off|landing|arriv|空港|便|飛行機|出発|到着)",
+ "links": 1
+}

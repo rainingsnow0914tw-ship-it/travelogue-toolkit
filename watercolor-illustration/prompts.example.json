@@ -1,0 +1,4 @@
+[
+ {"id": "day1_onsen", "prompt": "A small open-air hot spring bath at dusk, steam rising, autumn maple leaves floating on the water.", "after": "温泉に行った。", "alt": "夕暮れの露天風呂（挿絵）"},
+ {"id": "map_timeline", "prompt": "A completely fictional travel map timeline: a winter map with a dotted route line linking small round pins, each pin shows only an icon (airplane, car, hot-spring steam, shrine gate, ramen bowl, snowflake, home). No real place names, no readable words or numbers.", "alt": "架空の旅のルート地図（挿絵）"}
+]

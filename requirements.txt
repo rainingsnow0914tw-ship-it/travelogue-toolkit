@@ -1,0 +1,6 @@
+Pillow>=10
+numpy                # cover-maker
+imageio-ffmpeg       # trip-photo-prep（動画を扱うとき。PATH に ffmpeg があれば不要）
+reverse_geocoder     # trip-photo-prep（任意：GPS から地名をオフラインで引く）
+faster-whisper       # video-notes（自分のPCで文字起こし）
+opencc-python-reimplemented  # quote-check（任意：--s2t のときだけ）

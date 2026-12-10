@@ -1,0 +1,4 @@
+[
+ {"photo": "photos/day2_room.jpg", "hook": ["広すぎて", "叫んだ"], "sub": "私湯つきの部屋と、果実酒三杯", "label": "旅行記 2日目", "out": "covers/day2.png"},
+ {"photo": "photos/day3_gate.jpg", "hook": ["赤い", "大鳥居"], "sub": "夜は旅館で和牛ディナー", "label": "旅行記 3日目", "out": "covers/day3.png", "character": "me.png", "crop": [0.02, 0, 0.95, 0.75]}
+]

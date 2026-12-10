@@ -1,0 +1,17 @@
+# 自分の写真・出力物をうっかり公開しないために
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp4
+*.mov
+*.csv
+manifest.csv
+out/
+web/
+sheets/
+illust/
+covers/
+*.html
+.env
+__pycache__/
